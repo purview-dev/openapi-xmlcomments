@@ -32,7 +32,7 @@ avoidWhen: >-
   one of the declarations renamed rather than filtered.
 repository: purview-dev/openapi-xmlcomments
 category: build-tooling
-status: preview
+status: stable
 order: 65
 docs:
   source: github-path
